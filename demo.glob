@@ -1,0 +1,136 @@
+DIGEST 38bd1cbd60a7d0e6f21618904258c0d2
+Fdemo
+def 68:70 <> add
+R79:81 Corelib.Init.Datatypes <> nat ind
+binder 73:73 <> a:1
+binder 75:75 <> b:2
+R86:88 Corelib.Init.Datatypes <> nat ind
+R94:96 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R93:93 demo <> a:1 var
+R97:97 demo <> b:2 var
+R109:111 demo <> add def
+def 243:249 <> is_zero
+R256:258 Corelib.Init.Datatypes <> nat ind
+binder 252:252 <> n:3
+R263:266 Corelib.Init.Datatypes <> bool ind
+R279:279 demo <> n:3 var
+R290:290 Corelib.Init.Datatypes <> O constr
+R295:298 Corelib.Init.Datatypes <> true constr
+R304:304 Corelib.Init.Datatypes <> S constr
+R311:315 Corelib.Init.Datatypes <> false constr
+R333:339 demo <> is_zero def
+R365:371 demo <> is_zero def
+def 427:430 <> add3
+R441:443 Corelib.Init.Datatypes <> nat ind
+binder 433:433 <> a:5
+binder 435:435 <> b:6
+binder 437:437 <> c:7
+R448:450 Corelib.Init.Datatypes <> nat ind
+R460:462 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R456:458 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R455:455 demo <> a:5 var
+R459:459 demo <> b:6 var
+R463:463 demo <> c:7 var
+R475:478 demo <> add3 def
+def 546:554 <> factorial
+R561:563 Corelib.Init.Datatypes <> nat ind
+binder 557:557 <> n:8
+R568:570 Corelib.Init.Datatypes <> nat ind
+R583:583 demo <> n:8 var
+R594:594 Corelib.Init.Datatypes <> O constr
+R605:605 Corelib.Init.Datatypes <> S constr
+R614:616 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R613:613 demo <> n:8 var
+R617:625 demo <> factorial:9 def
+R646:654 demo <> factorial def
+def 730:741 <> complex_calc
+R750:752 Corelib.Init.Datatypes <> nat ind
+binder 744:744 <> x:11
+binder 746:746 <> y:12
+R757:759 Corelib.Init.Datatypes <> nat ind
+R776:778 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R775:775 demo <> x:11 var
+R779:779 demo <> y:12 var
+binder 770:770 <> a:13
+R796:798 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R795:795 demo <> x:11 var
+R799:799 demo <> y:12 var
+binder 790:790 <> b:14
+R807:809 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R806:806 demo <> a:13 var
+R810:810 demo <> b:14 var
+R822:833 demo <> complex_calc def
+def 929:939 <> apply_twice
+R949:952 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R946:948 Corelib.Init.Datatypes <> nat ind
+R953:955 Corelib.Init.Datatypes <> nat ind
+binder 942:942 <> f:15
+R963:965 Corelib.Init.Datatypes <> nat ind
+binder 959:959 <> n:16
+R970:972 Corelib.Init.Datatypes <> nat ind
+R979:979 demo <> f:15 var
+R982:982 demo <> f:15 var
+R984:984 demo <> n:16 var
+def 1000:1002 <> inc
+R1009:1011 Corelib.Init.Datatypes <> nat ind
+binder 1005:1005 <> n:17
+R1018:1020 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R1017:1017 demo <> n:17 var
+R1033:1043 demo <> apply_twice def
+R1045:1047 demo <> inc def
+def 1191:1201 <> curried_add
+R1208:1210 Corelib.Init.Datatypes <> nat ind
+binder 1204:1204 <> n:18
+R1218:1221 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1215:1217 Corelib.Init.Datatypes <> nat ind
+R1222:1224 Corelib.Init.Datatypes <> nat ind
+R1237:1239 Corelib.Init.Datatypes <> nat ind
+binder 1233:1233 <> m:19
+R1245:1247 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R1244:1244 demo <> n:18 var
+R1248:1248 demo <> m:19 var
+R1261:1271 demo <> curried_add def
+def 1325:1328 <> add'
+R1335:1337 Corelib.Init.Datatypes <> nat ind
+binder 1331:1331 <> a:20
+R1345:1347 Corelib.Init.Datatypes <> nat ind
+binder 1341:1341 <> b:21
+R1352:1354 Corelib.Init.Datatypes <> nat ind
+R1360:1362 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R1359:1359 demo <> a:20 var
+R1363:1363 demo <> b:21 var
+R1375:1378 demo <> add' def
+R1436:1438 demo <> add def
+def 1504:1510 <> compose
+binder 1513:1513 <> A:22
+binder 1515:1515 <> B:23
+binder 1517:1517 <> C:24
+R1533:1536 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1532:1532 demo <> B:23 var
+R1537:1537 demo <> C:24 var
+binder 1528:1528 <> f:25
+R1546:1549 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1545:1545 demo <> A:22 var
+R1550:1550 demo <> B:23 var
+binder 1541:1541 <> g:26
+R1558:1558 demo <> A:22 var
+binder 1554:1554 <> x:27
+R1563:1563 demo <> C:24 var
+R1570:1570 demo <> f:25 var
+R1573:1573 demo <> g:26 var
+R1575:1575 demo <> x:27 var
+def 1591:1598 <> plus_one
+R1605:1607 Corelib.Init.Datatypes <> nat ind
+binder 1601:1601 <> n:28
+R1614:1616 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R1613:1613 demo <> n:28 var
+def 1631:1639 <> times_two
+R1646:1648 Corelib.Init.Datatypes <> nat ind
+binder 1642:1642 <> n:29
+R1655:1657 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R1654:1654 demo <> n:29 var
+def 1673:1692 <> plus_one_then_double
+R1697:1703 demo <> compose def
+R1711:1719 demo <> times_two def
+R1721:1728 demo <> plus_one def
+R1740:1759 demo <> plus_one_then_double def
